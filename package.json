@@ -1,0 +1,22 @@
+{
+  "name": "commit-lint-cli",
+  "version": "1.0.0",
+  "description": "A CLI tool to lint git commit messages against conventional commit standards",
+  "main": "index.js",
+  "bin": {
+    "commitlint": "./cli.js"
+  },
+  "scripts": {
+    "test": "node test.js"
+  },
+  "keywords": [
+    "git",
+    "commit",
+    "lint",
+    "conventional-commits",
+    "cli",
+    "commit-message"
+  ],
+  "author": "Jerrytriple8",
+  "license": "MIT"
+}
